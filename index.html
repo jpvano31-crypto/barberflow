@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BarberFlow - Premium Barbering SaaS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          colors: {
+            gold: {
+              50: '#fdfaf1',
+              100: '#f9f1d8',
+              200: '#f1e0ae',
+              300: '#e7c979',
+              400: '#dbac47',
+              500: '#c5912d',
+              600: '#aa7523',
+              700: '#8d5a20',
+              800: '#754a20',
+              900: '#643f1f',
+              DEFAULT: '#c5912d'
+            },
+            dark: {
+              DEFAULT: '#111111',
+              card: '#1a1a1a',
+              input: '#222222',
+              hover: '#262626'
+            }
+          }
+        }
+      }
+    }
+  </script>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.37.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "recharts": "https://esm.sh/recharts@^3.6.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-black text-white selection:bg-gold selection:text-black">
+  <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

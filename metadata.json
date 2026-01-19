@@ -1,0 +1,10 @@
+
+{
+  "name": "BarberFlow SaaS",
+  "description": "Plataforma SaaS multi-tenant para barbearias com agendamento inteligente, split de pagamentos via Stripe e consultoria de estilo via Gemini Live API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
